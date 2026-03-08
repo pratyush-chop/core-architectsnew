@@ -1,0 +1,60 @@
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #111;
+  color: white;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 120px 20px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.hero button {
+  padding: 12px 24px;
+  margin-top: 20px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+.service {
+  padding: 20px;
+  border: 1px solid #eee;
+}
+
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+.portfolio img {
+  width: 100%;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+}
